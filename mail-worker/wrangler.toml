@@ -1,4 +1,4 @@
-name = "cloud-mail"
+name = "cloud-mail-cinematicfilm"
 main = "src/index.js"
 compatibility_date = "2025-06-04"
 keep_vars = true
@@ -8,12 +8,12 @@ enabled = true
 
 [[d1_databases]]
 binding = "db"
-database_name = "cloud-mail"
-database_id = "bedace6c-e6c7-4b20-9f0c-667af8e94d09"
+database_name = "cloud-mail-cinematicfilm"
+database_id = "97dd1dec-ac17-40db-ac5b-b3399e7e55df"
 
 [[kv_namespaces]]
 binding = "kv"
-id = "6589a393e92244e5b7e44006105eaae0"
+id = "06c9740b9e434ea2ab3e7876519d46d9"
 
 [[send_email]]
 name = "forward"
